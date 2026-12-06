@@ -27,17 +27,13 @@ Participants are assigned to one of four conditions:
 4. **Feed:** five topic videos followed by the focal ad (position 6). Videos play automatically with sound on. Participants can skip ahead or scroll back, but must swipe through all videos to continue.
 5. **Redirect to the questionnaire (Qualtrics):** an anonymous participant ID is passed in the URL so that questionnaire responses can be matched to the app's behavioral log.
 
-The questionnaire measures (perceived recommendation accuracy, perceived effortlessness, microflow fluency and absorption, attitude toward the ad, and advertising value) are collected in Qualtrics and are described in the paper. They are not part of this repository.
-
 ## Stimuli
 
 - **16 videos in total:** 5 videos for each of the three topics, plus one advertising video.
 - **Focal ad:** an 8-second video ad for a desk lamp from a fictitious furniture brand. It is identical across all topics and always appears at position 6.
 - **Source:** the topic videos were selected from Canva's free stock TikTok video library and edited by one person to keep editing quality constant. All videos were pretested before the main study.
-- **Matched by position:** displayed engagement metrics (likes, comments, reshares) are identical across topics at each feed position, and video lengths are closely matched (within about 2 seconds). For example, the video at position 3 always shows 891 likes, 95 comments, and 140 reshares, whatever the topic. This holds social-proof cues and video length constant across conditions.
-- **License of the videos:** the video stimuli come from Canva's stock library and are not covered by this repository's license.
-
-Screen recordings of all three topic feeds in both navigation conditions are available on OSF: [OSF link].
+- **Matched by position:** displayed engagement metrics (likes, comments, reshares) are identical across topics at each feed position, and video lengths are closely matched. For example, the video at position 3 always shows 891 likes, 95 comments, and 140 reshares, whatever the topic. This holds social-proof cues and video length constant across conditions.
+- **License of the videos:** the video stimuli come from Canva's stock library.
 
 All feed content is defined in `DICE/static/data/friction_scroll_videos.csv` (semicolon-separated, 18 rows: one per topic × position, with the ad row repeated for each topic). Its key columns are:
 
