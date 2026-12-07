@@ -83,7 +83,7 @@ The app's behavioral log contains one row per participant × video:
 | `nav_condition` | Navigational effortlessness condition: `normal` (high) or `friction` (low) |
 | `preference_alignment` | Recommendation accuracy condition: most (high) or least (low) preferred topic |
 | `topic_ranking` | The participant's final topic ranking, most to least preferred (e.g. "FOOD, SPORT, TRAVEL") |
-| `topic_ranking_initial` | The order initially displayed on the ranking page. Identical to `topic_ranking` means the participant did not reorder; different means they did; blank means the ranking script did not run, so treat `topic_ranking` with caution for that row |
+| `topic_ranking_initial` | The order initially displayed on the ranking page. Identical to `topic_ranking` means the participant did not reorder; different means they did; blank means the ranking script did not run |
 | `sequence_position` | Position of the video in the feed (1–6) |
 | `watch_time_seconds` | Seconds the video was actually playing |
 | `video_length_seconds` | Length of the clip |
@@ -99,7 +99,7 @@ The app's behavioral log contains one row per participant × video:
 
 Device information (device type, screen resolution, touch capability) is also recorded per participant.
 
-Participants who leave before reaching the feed (for example, during topic ranking) do not appear in the log, so the number of logged participants may be lower than the number of recruitment-platform submissions.
+Participants who leave before reaching the feed (for example, during topic ranking) do not appear in the log.
 
 ## Platform
 
