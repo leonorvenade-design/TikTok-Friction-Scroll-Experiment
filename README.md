@@ -8,7 +8,7 @@ The feed is an adapted version of [DICE TikTok](https://github.com/Howquez/DICE-
 
 ## Experimental design
 
-Participants are assigned to one of four conditions:
+Participants are randomly assigned to one of four conditions:
 
 | Factor | High | Low |
 |---|---|---|
